@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "name": "iPhone 14 Pro",
+    "description": "Apple'ın en yeni amiral gemisi telefonu. Dynamic Island ve 48 MP kamera.",
+    "price": 39999.99,
+    "imageUrl": "assets/images/iphone14.jpg"
+  },
+  {
+    "id": "2",
+    "name": "MacBook Pro M3",
+    "description": "16 inç Retina ekran, 16GB RAM ve M3 Pro çip ile güçlü performans.",
+    "price": 54999.99,
+    "imageUrl": "assets/images/macbook.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Sony WH-1000XM5",
+    "description": "Gürültü önleyici kulaklık. Sektör lideri ses kalitesi.",
+    "price": 8999.99,
+    "imageUrl": "assets/images/headphones.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Samsung Odyssey G9",
+    "description": "49 inç Super Ultra Wide monitör. 240Hz yenileme hızı.",
+    "price": 25999.99,
+    "imageUrl": "assets/images/monitor.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Nike Air Jordan 1",
+    "description": "Klasik basketbol ayakkabısı. Retro stil ve konfor.",
+    "price": 4599.99,
+    "imageUrl": "assets/images/shoes.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Kindle Paperwhite",
+    "description": "Suya dayanıklı e-kitap okuyucu. 6.8 inç ekran ve sıcak ışık.",
+    "price": 2999.99,
+    "imageUrl": "assets/images/kindle.jpg"
+  }
+]
